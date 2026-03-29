@@ -31,7 +31,7 @@ export default function RootLayout({
       <body className="min-h-full">
         <Script
           defer
-          src="https://bmad-analytics-platform.netlify.app/api/sites/YOUR_SITE_ID/tracker.js"
+          src="https://analytics.appfor.you/api/sites/bmad-weather/tracker.js"
           strategy="afterInteractive"
         />
         {children}
